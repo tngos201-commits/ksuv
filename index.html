@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>질병관리청 국민 정보전달 포털 | 국민의 건강한 일상을 지킵니다</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 정부 공식 누리집 안내 바 -->
+  <div class="gov-banner" role="region" aria-label="대한민국 정부 공식 누리집 안내">
+    <div class="container gov-banner-inner">
+      <span class="gov-flag" aria-hidden="true">🇰🇷</span>
+      <span>이 누리집은 대한민국 공식 전자정부 누리집(질병관리청 국민 안내 포털)입니다.</span>
+    </div>
+  </div>
+
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="질병관리청 홈으로 이동">
+        <span class="logo-mark" aria-hidden="true">KDCA</span>
+        <span class="logo-text">
+          <strong>질병관리청</strong>
+          <small>국민 정보전달 포털</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="주 메뉴">
+        <a href="#core-tasks">주요 업무</a>
+        <a href="#health-info">건강·감염병 정보</a>
+        <a href="#faq-section">자주 묻는 질문</a>
+        <a href="#contact-section">1339 상담안내</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-search-trigger" id="openSearchBtn" aria-label="통합 검색 열기">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>검색</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 히어로 섹션 -->
+    <section class="hero">
+      <!-- 배경 카카오프렌즈 스타일 캐릭터 장식 -->
+      <div class="hero-bg-characters" aria-hidden="true">
+        <!-- 라이언 스타일 캐릭터 -->
+        <svg class="bg-char bg-char-ryan" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="46" cy="48" r="18" fill="#E09A3E" />
+          <circle cx="134" cy="48" r="18" fill="#E09A3E" />
+          <circle cx="90" cy="96" r="56" fill="#E09A3E" />
+          <!-- 눈썹 -->
+          <rect x="60" y="76" width="18" height="4.5" rx="2.25" fill="#2B1D12" />
+          <rect x="102" y="76" width="18" height="4.5" rx="2.25" fill="#2B1D12" />
+          <!-- 눈 -->
+          <circle cx="69" cy="89" r="4.5" fill="#2B1D12" />
+          <circle cx="111" cy="89" r="4.5" fill="#2B1D12" />
+          <!-- 코/입 주변 흰색 -->
+          <circle cx="82" cy="107" r="10" fill="#FFF8EE" />
+          <circle cx="98" cy="107" r="10" fill="#FFF8EE" />
+          <circle cx="90" cy="100" r="5.5" fill="#2B1D12" />
+          <!-- 볼터치 -->
+          <ellipse cx="56" cy="103" rx="8" ry="5" fill="#F28B82" opacity="0.55" />
+          <ellipse cx="124" cy="103" rx="8" ry="5" fill="#F28B82" opacity="0.55" />
+        </svg>
+
+        <!-- 어피치 스타일 캐릭터 -->
+        <svg class="bg-char bg-char-apeach" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M90 34C118 34 144 64 144 102C144 134 120 152 90 152C60 152 36 134 36 102C36 64 62 34 90 34Z" fill="#FFB8C6" />
+          <!-- 눈 -->
+          <circle cx="71" cy="92" r="4.5" fill="#2B1D12" />
+          <circle cx="109" cy="92" r="4.5" fill="#2B1D12" />
+          <!-- 볼터치 -->
+          <ellipse cx="57" cy="103" rx="9" ry="5.5" fill="#FF7A95" opacity="0.65" />
+          <ellipse cx="123" cy="103" rx="9" ry="5.5" fill="#FF7A95" opacity="0.65" />
+          <!-- 입 -->
+          <path d="M82 106C84 114 96 114 98 106Z" fill="#FF5C7C" />
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-badge">국민과 함께하는 건강한 대한민국</span>
+          <h1>질병으로부터 안전한 일상,<br />질병관리청이 지켜갑니다</h1>
+          <p class="hero-desc">
+            감염병 예방과 신속한 방역 대응부터 국가 예방접종, 만성질환 관리, 해외감염병 검역까지
+            국민의 건강을 보호하기 위한 질병관리청의 핵심 업무를 한눈에 확인하세요.
+          </p>
+
+          <form class="hero-search" id="heroSearchForm" role="search">
+            <label for="heroSearchInput" class="sr-only">궁금한 질병이나 업무를 검색하세요</label>
+            <input
+              type="search"
+              id="heroSearchInput"
+              placeholder="예: 예방접종, 해외감염병, 1339, 만성질환, 역학조사..."
+              autocomplete="off"
+            />
+            <button type="submit" class="btn-primary">검색</button>
+          </form>
+
+          <div class="keyword-chips" aria-label="추천 검색어">
+            <span>인기 검색어:</span>
+            <button type="button" class="chip" data-keyword="예방접종">국가예방접종</button>
+            <button type="button" class="chip" data-keyword="검역">해외감염병 검역</button>
+            <button type="button" class="chip" data-keyword="만성질환">만성질환 관리</button>
+            <button type="button" class="chip" data-keyword="1339">1339 콜센터</button>
+          </div>
+        </div>
+
+        <aside class="hero-quick-card" aria-label="국민 바로가기 서비스">
+          <h2>국민 주요 서비스 바로가기</h2>
+          <ul class="quick-links">
+            <li>
+              <a href="#core-tasks" data-task-trigger="infectious">
+                <span class="ql-icon" aria-hidden="true">🛡️</span>
+                <div>
+                  <strong>감염병 예방·대응</strong>
+                  <small>감시체계 및 방역 대응 안내</small>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#core-tasks" data-task-trigger="vaccination">
+                <span class="ql-icon" aria-hidden="true">💉</span>
+                <div>
+                  <strong>국가 예방접종 도우미</strong>
+                  <small>어린이·어르신 무료접종 안내</small>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#core-tasks" data-task-trigger="quarantine">
+                <span class="ql-icon" aria-hidden="true">✈️</span>
+                <div>
+                  <strong>해외감염병·검역 안내</strong>
+                  <small>출입국 검역 및 Q-CODE 정보</small>
+                </div>
+              </a>
+            </li>
+            <li>
+              <a href="#contact-section">
+                <span class="ql-icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>1339 질병관리청 콜센터</strong>
+                  <small>24시간 연중무휴 감염병 상담</small>
+                </div>
+              </a>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 주요 업무 6대 분야 -->
+    <section id="core-tasks" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CORE MISSIONS</span>
+          <h2>질병관리청 6대 주요 업무</h2>
+          <p>각 업무 카드를 선택하시면 국민에게 제공되는 구체적인 서비스와 역할을 확인하실 수 있습니다.</p>
+        </div>
+
+        <div class="tasks-grid" id="tasksGrid">
+          <article class="task-card" data-task-id="infectious">
+            <div class="task-icon" aria-hidden="true">🦠</div>
+            <h3>감염병 예방 및 방역 대응</h3>
+            <p>국내외 감염병 발생을 상시 감시하고, 신속한 역학조사와 격리·방역 조치를 통해 확산을 차단합니다.</p>
+            <button type="button" class="btn-text" data-open-task="infectious">자세히 보기 →</button>
+          </article>
+
+          <article class="task-card" data-task-id="vaccination">
+            <div class="task-icon" aria-hidden="true">💉</div>
+            <h3>국가 예방접종 사업</h3>
+            <p>영유아, 어린이, 임신부, 어르신 등 대상자별 필수 예방접종을 지원하고 백신 수급과 안전을 관리합니다.</p>
+            <button type="button" class="btn-text" data-open-task="vaccination">자세히 보기 →</button>
+          </article>
+
+          <article class="task-card" data-task-id="chronic">
+            <div class="task-icon" aria-hidden="true">❤️</div>
+            <h3>만성질환 및 건강위해 관리</h3>
+            <p>국민건강영양조사를 바탕으로 고혈압·당뇨 등 만성질환, 희귀질환 지원 및 손상 예방 정책을 추진합니다.</p>
+            <button type="button" class="btn-text" data-open-task="chronic">자세히 보기 →</button>
+          </article>
+
+          <article class="task-card" data-task-id="quarantine">
+            <div class="task-icon" aria-hidden="true">🛃</div>
+            <h3>검역 및 해외감염병 차단</h3>
+            <p>전국 공항·항만 검역소를 운영하며 해외 유입 감염병을 차단하고 해외여행자 건강정보를 제공합니다.</p>
+            <button type="button" class="btn-text" data-open-task="quarantine">자세히 보기 →</button>
+          </article>
+
+          <article class="task-card" data-task-id="research">
+            <div class="task-icon" aria-hidden="true">🔬</div>
+            <h3>보건의료 연구개발 (R&amp;D)</h3>
+            <p>국립보건연구원을 중심으로 신종 감염병 백신·치료제 개발, 유전체 연구 및 진단기술 고도화를 수행합니다.</p>
+            <button type="button" class="btn-text" data-open-task="research">자세히 보기 →</button>
+          </article>
+
+          <article class="task-card" data-task-id="communication">
+            <div class="task-icon" aria-hidden="true">📢</div>
+            <h3>위기소통 및 국민참여</h3>
+            <p>1339 콜센터 운영, 투명한 브리핑 및 행동수칙 안내를 통해 국민과 신속하고 정확하게 소통합니다.</p>
+            <button type="button" class="btn-text" data-open-task="communication">자세히 보기 →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 국민 건강·감염병 정보 (탭) -->
+    <section id="health-info" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">HEALTH &amp; SAFETY</span>
+          <h2>국민을 위한 건강·감염병 안내</h2>
+          <p>일상에서 꼭 알아두어야 할 계절별 감염병 주의사항과 예방접종 정보를 확인하세요.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="건강 정보 분류">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-seasonal">계절별 감염병 수칙</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-vaccine">생애주기별 예방접종</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-travel">해외여행 건강수칙</button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel active" id="tab-seasonal" role="tabpanel">
+            <div class="info-cards-3">
+              <div class="info-box">
+                <span class="badge-tag">호흡기 감염병</span>
+                <h4>인플루엔자·코로나19 예방</h4>
+                <p>흐르는 물에 비누로 30초 이상 손 씻기, 기침 예절 지키기, 실내 환기(2시간마다 10분 이상)를 실천하세요.</p>
+              </div>
+              <div class="info-box">
+                <span class="badge-tag">수인성·식품매개</span>
+                <h4>식중독·노로바이러스 주의</h4>
+                <p>음식은 충분히 익혀 먹고, 물은 끓여 마시며, 조리 전후 손 씻기와 도마·칼 구분 사용을 지켜주세요.</p>
+              </div>
+              <div class="info-box">
+                <span class="badge-tag">매개체 감염병</span>
+                <h4>진드기·모기 매개 질환</h4>
+                <p>야외활동 시 긴 옷을 착용하고 기피제를 사용하며, 귀가 후 즉시 샤워하고 진드기 물림 여부를 확인하세요.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-vaccine" role="tabpanel" hidden>
+            <div class="info-cards-3">
+              <div class="info-box">
+                <span class="badge-tag">어린이 (만 12세 이하)</span>
+                <h4>국가예방접종 무료 지원</h4>
+                <p>BCG, B형간염, DTaP, MMR, 일본뇌염 등 필수 예방접종을 지정 의료기관에서 무료로 받을 수 있습니다.</p>
+              </div>
+              <div class="info-box">
+                <span class="badge-tag">임신부</span>
+                <h4>인플루엔자·백일해 예방</h4>
+                <p>임신 중 인플루엔자 무료접종을 통해 산모와 태아를 보호하고, 출산 전후 가족 내 감염을 예방합니다.</p>
+              </div>
+              <div class="info-box">
+                <span class="badge-tag">어르신 (만 65세 이상)</span>
+                <h4>폐렴구균·인플루엔자 지원</h4>
+                <p>만 65세 이상 어르신은 전국 보건소 및 지정 위탁의료기관에서 인플루엔자 및 폐렴구균 무료접종이 가능합니다.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="tab-travel" role="tabpanel" hidden>
+            <div class="info-cards-3">
+              <div class="info-box">
+                <span class="badge-tag">출국 전</span>
+                <h4>방문국 감염병 확인 및 접종</h4>
+                <p>출국 2~4주 전 방문 국가의 유행 감염병을 확인하고, 필요한 예방접종(황열, A형간염 등)과 예방약을 준비하세요.</p>
+              </div>
+              <div class="info-box">
+                <span class="badge-tag">여행 중</span>
+                <h4>현지 위생 및 동물 접촉 주의</h4>
+                <p>안전한 식수·음식을 섭취하고, 모기·야생동물·낙타 등과의 불필요한 접촉을 피하세요.</p>
+              </div>
+              <div class="info-box">
+                <span class="badge-tag">입국 시</span>
+                <h4>검역관리지역 입국 건강상태 신고</h4>
+                <p>발열·기침 등 증상이 있을 경우 입국 시 검역관에게 알리고, 귀가 후 증상 발생 시 1339로 문의하세요.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자주 묻는 질문 (FAQ) -->
+    <section id="faq-section" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">FAQ</span>
+          <h2>국민이 자주 묻는 질문</h2>
+          <p>질병관리청 업무 및 이용과 관련하여 가장 많이 문의하시는 내용을 모았습니다.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>국가예방접종은 어디서 무료로 받을 수 있나요?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>전국 보건소 및 질병관리청이 지정한 위탁의료기관(동네 병·의원)에서 주소지와 관계없이 무료로 접종받으실 수 있습니다. 방문 전 해당 의료기관의 백신 보유 여부를 전화로 확인하시는 것이 좋습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>해외여행 후 발열이나 호흡기 증상이 나타나면 어떻게 해야 하나요?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>입국 시 증상이 있다면 공항·항만 검역관에게 즉시 신고하시고, 귀가 후 증상이 발생한 경우에는 의료기관 방문 전 질병관리청 콜센터(1339) 또는 관할 보건소에 먼저 연락해 안내를 받으시기 바랍니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>희귀질환자 의료비 지원은 어떻게 신청하나요?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>질병관리청이 지정한 희귀질환을 진단받은 건강보험가입자 중 소득·재산 기준을 충족하는 경우, 환자 또는 보호자가 관할 보건소에 방문하거나 온라인으로 의료비 지원을 신청할 수 있습니다.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>1339 질병관리청 콜센터는 언제 이용할 수 있나요?</span>
+              <span class="faq-toggle" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer" hidden>
+              <p>1339 콜센터는 평일·주말·공휴일 구분 없이 24시간 연중무휴로 운영됩니다. 감염병 의심 증상 상담, 예방접종 문의, 해외감염병 정보 등 질병관리 관련 민원을 무료로 상담받으실 수 있습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1339 콜센터 안내 배너 -->
+    <section id="contact-section" class="contact-banner">
+      <div class="container contact-inner">
+        <div>
+          <span class="contact-label">24시간 국민 건강 상담</span>
+          <h2>질병관리청 콜센터 <strong>1339</strong></h2>
+          <p>감염병 신고·상담, 예방접종 안내, 해외감염병 문의까지 언제든 전문 상담원의 안내를 받으실 수 있습니다.</p>
+        </div>
+        <div class="contact-meta">
+          <div class="contact-box">
+            <span>운영시간</span>
+            <strong>연중무휴 24시간</strong>
+          </div>
+          <div class="contact-box">
+            <span>대표번호</span>
+            <strong>국번 없이 1339</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>질병관리청 (Korea Disease Control and Prevention Agency)</strong>
+        <p>(28159) 충청북도 청주시 흥덕구 오송읍 오송생명2로 187</p>
+        <p>국민 정보전달 포털 안내 | 대표전화: 1339</p>
+      </div>
+      <div class="footer-copy">
+        <p>© Korea Disease Control and Prevention Agency. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 업무 상세 모달 -->
+  <div class="modal-backdrop" id="taskModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeTaskModal" aria-label="창 닫기">✕</button>
+      <div class="modal-header">
+        <span class="modal-icon" id="modalIcon" aria-hidden="true"></span>
+        <h3 id="modalTitle">업무 제목</h3>
+      </div>
+      <p class="modal-lead" id="modalLead"></p>
+      <div class="modal-body">
+        <h4>주요 추진 내용</h4>
+        <ul id="modalPoints"></ul>
+        <div class="modal-tip" id="modalTip"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 검색 결과 모달 -->
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="closeSearchModal" aria-label="검색 창 닫기">✕</button>
+      <h3 id="searchModalTitle">포털 통합 검색</h3>
+      <form class="modal-search-form" id="modalSearchForm">
+        <input type="search" id="modalSearchInput" placeholder="검색어를 입력하세요 (예: 백신, 검역, 만성질환)" autocomplete="off" />
+        <button type="submit" class="btn-primary">검색</button>
+      </form>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
